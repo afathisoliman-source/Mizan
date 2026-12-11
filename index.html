@@ -1003,7 +1003,7 @@ body.homeOn .shell{column-gap:0!important}
  .rail button.on i{background:var(--g2)}
  .rail button:focus-visible{outline:2px solid var(--g);outline-offset:-2px}
  .rail .brandM{margin:0 0 6px!important}
- .rlMk{display:block}.rlTx{display:none}
+ .rail .brandM{font-size:1rem!important}
  .main{padding:4px 10px 104px!important}
  #abSet,#abAcc{display:grid}
  .abI button{width:48px;height:48px}
@@ -1018,9 +1018,7 @@ body.homeOn .shell{column-gap:0!important}
  .hmK{display:none}
  .hmHx{flex-basis:100%}
  .hmHero h1{font-size:1.25rem}
- .hmM{margin:6px 0 0;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
- .hmM::-webkit-scrollbar{display:none}
- .hmM span{flex:none;white-space:nowrap}
+ .hmM{margin:6px 0 0;gap:4px}
  .hmM span{font-size:12px;padding:1px 8px}
  .hmHa{flex-wrap:nowrap;width:100%}
  .hmHa>button{flex:1 1 0;min-width:0;padding:4px 10px;white-space:normal;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
@@ -1043,6 +1041,7 @@ body.homeOn .shell{column-gap:0!important}
 /* مراجعة 2.5.2: شريط بأيقونات فقط تحت 360 بكسل ومع الخط الكبير */
 @media screen and (max-width:359px){:root,html[lang=en]{--railW:52px}.rail button,html[lang=en] .rail button{width:52px!important}.rail button span{display:none}.rail button i{width:44px}.rail button{min-height:48px}}
 @media screen and (max-width:599px){html.fsL,html.fsL[lang=en]{--railW:52px}html.fsL .rail button{width:52px!important}html.fsL .rail button span{display:none}html.fsL .rail button i{width:44px}html.fsL .rail button{min-height:48px}}
+@media screen and (max-width:399px){.hmM{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.hmM::-webkit-scrollbar{display:none}.hmM span{flex:none;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -4235,7 +4234,7 @@ function coOpen(){const body=mzDlg('coBg',L('الشركات','Companies'),true),
 /* البداية الأولى يتولاها معالج الإعداد في وحدة الملف التعريفي أدناه */
 /* ===================== الملف التعريفي والإعداد الأولي والإعدادات وحول التطبيق =====================
    مفتاح حفظ جديد واحد: mz_profile (كائن واحد) مع بقاء المفاتيح القائمة مصدرًا للغة والبلد والقطاع */
-const MZ_VER='2.5.2',MZ_BUILD='2026-12-11',MZ_BUILDNO='2026.12.11-b9',RULES_VER='2026.12.10';
+const MZ_VER='2.5.2',MZ_BUILD='2026-12-11',MZ_BUILDNO='2026.12.11-b10',RULES_VER='2026.12.10';
 /* بيانات الناشر: املأ الحقلين قبل النشر وتظهر تلقائيًا في الإعدادات وحول التطبيق وتُخفى ما دامت فارغة */
 const MZ_PUB=MZ_CFG.publisher;
 const OTHER_C=[['AE','الإمارات العربية المتحدة','United Arab Emirates','AED'],['KW','الكويت','Kuwait','KWD'],['QA','قطر','Qatar','QAR'],['BH','البحرين','Bahrain','BHD'],['OM','عُمان','Oman','OMR'],['JO','الأردن','Jordan','JOD'],['LB','لبنان','Lebanon','LBP'],['IQ','العراق','Iraq','IQD'],['SY','سوريا','Syria','SYP'],['PS','فلسطين','Palestine','ILS'],['YE','اليمن','Yemen','YER'],['SD','السودان','Sudan','SDG'],['LY','ليبيا','Libya','LYD'],['TN','تونس','Tunisia','TND'],['DZ','الجزائر','Algeria','DZD'],['MA','المغرب','Morocco','MAD'],['TR','تركيا','Turkey','TRY'],['PK','باكستان','Pakistan','PKR'],['IN','الهند','India','INR'],['GB','المملكة المتحدة','United Kingdom','GBP'],['DE','ألمانيا','Germany','EUR'],['FR','فرنسا','France','EUR'],['US','الولايات المتحدة','United States','USD'],['ZZ','بلد آخر غير مدرج','Other, not listed','USD']];
